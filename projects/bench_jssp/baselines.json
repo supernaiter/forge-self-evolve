@@ -1,0 +1,33 @@
+{
+  "metric": "score = -(mean makespan over all instances). Higher is better.",
+  "problem": "jssp_construct_procedure",
+  "source": "LLM4AD (arXiv:2412.17287) task/optimization/jssp_construct procedure, reimplemented from its mathematical specification only (no code ported).",
+  "warning": "This procedure has no per-job operation ordering constraint. It is not the classical job-shop scheduling problem (JSSP); its makespans are NOT comparable to Taillard-style standard JSSP benchmark values.",
+  "data": {
+    "processing_time_distribution": "randint(10, 100) per (job, machine) pair, numpy upper bound exclusive",
+    "numpy_seed": 2024
+  },
+  "scales": {
+    "full": {
+      "n_instance": 16,
+      "n_jobs": 50,
+      "n_machines": 10,
+      "baselines": {
+        "spt": {"score": -5872.6875, "mean_makespan": 5872.6875}
+      }
+    },
+    "mock": {
+      "n_instance": 16,
+      "n_jobs": 10,
+      "n_machines": 5,
+      "baselines": {
+        "spt": {"score": -1081.125, "mean_makespan": 1081.125}
+      }
+    }
+  },
+  "literature_reference_unverified": {
+    "note": "ECT (earliest completion time) is a common dispatching-rule baseline but is intentionally NOT a seed here, to leave headroom for the search. Computed locally with this pack's own procedure, not from a published paper number.",
+    "ect_full_score": -3017.4375,
+    "ect_mock_score": -669.9375
+  }
+}

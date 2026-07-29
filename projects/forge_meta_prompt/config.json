@@ -1,0 +1,1 @@
+{"smoke_skip": "外側スコアが外部playgroundの内側実走行を要するためmockスモーク不成立", "generations": 8, "batch_size": 6, "max_cheap_calls": 60, "max_smart_calls": 0, "reflect_every": 0, "parents": 3, "archive_capacity": 30, "ssot": true, "workers": 1, "cheap_workers": 1, "seed": 0, "eval_timeout": 2000}

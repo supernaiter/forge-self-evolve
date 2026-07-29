@@ -1,0 +1,37 @@
+{
+  "metric": "score = size of the constructed cap set (float(len(capset))). Higher is better.",
+  "problem": "cap_set_construction",
+  "source": "Problem setting from FunSearch (Nature 625, 2024). Independent implementation from the mathematical specification only; no code ported from FunSearch or LLM4AD (arXiv:2412.17287).",
+  "space": "Z_3^n, points enumerated in lexicographic order",
+  "scales": {
+    "full": {
+      "n": 8,
+      "baselines": {
+        "trivial": {"score": 256.0},
+        "quadratic": {"score": 293.0}
+      }
+    },
+    "mock": {
+      "n": 6,
+      "baselines": {
+        "trivial": {"score": 64.0},
+        "quadratic": {"score": 71.0}
+      }
+    }
+  },
+  "literature_reference_unverified": {
+    "note": "FunSearch's discovered n=8 priority function is intentionally NOT used as a seed here, to avoid handing the search the answer. Its reported score is recorded below for orientation only; it has not been reproduced by this pack's own construction procedure.",
+    "funsearch_record_n8": 512,
+    "trivial_construction_n8": 256,
+    "citation": "Romera-Paredes et al., Mathematical discoveries from program search with large language models, Nature 625 (2024)"
+  },
+  "known_exact_max_cap_set_size": {
+    "note": "Established mathematical results (OEIS A090245), independent of any search method. Provided for orientation on small n; n=8 is not this problem's target and remains an open research question beyond FunSearch's 512 lower bound.",
+    "n=1": 2,
+    "n=2": 4,
+    "n=3": 9,
+    "n=4": 20,
+    "n=5": 45,
+    "n=6": 112
+  }
+}

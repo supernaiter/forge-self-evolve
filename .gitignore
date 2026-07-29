@@ -1,0 +1,11 @@
+.env.local
+.env.override
+.env.override.*
+__pycache__/
+*.pyc
+.DS_Store
+
+# execution artifacts: not committed (large, non-reproducible-by-diff)
+runs/
+reports/
+artifacts/
